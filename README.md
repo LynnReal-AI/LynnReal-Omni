@@ -22,6 +22,13 @@
   <a href="#acknowledgments">Citation</a>
 </p>
 
+> [!NOTE]
+> **LynnReal-Omni 2.0 is now available in the LynnReal repository.**
+> The 2.0 README includes the demo, model downloads, and inference instructions.
+> [LynnReal repository](https://github.com/LynnReal-AI/LynnReal) ·
+> [Omni 2.0 documentation](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni) ·
+> [简体中文](https://github.com/LynnReal-AI/LynnReal/blob/main/lynnreal-omni/README_zh-CN.md)
+
 > [!IMPORTANT]
 > 🔥 **ComfyUI supports Standard four-step and Flash three-step generation.** Workflows, required
 > nodes and model layout are under [`comfyui/`](comfyui/). For limited VRAM, use the matching
