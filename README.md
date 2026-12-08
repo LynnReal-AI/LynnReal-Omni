@@ -24,7 +24,7 @@
 
 > [!NOTE]
 > **LynnReal-Omni 2.0 is now available in the LynnReal repository.**
-> The 2.0 README includes the demo, model downloads, and inference instructions.
+> Omni 2.0 supports 30-second 1080p streaming clips for text-to-video and other supported generation modes. The 2.0 README includes sampling commands, model downloads, and demos.
 > [LynnReal repository](https://github.com/LynnReal-AI/LynnReal) ·
 > [Omni 2.0 documentation](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni) ·
 > [简体中文](https://github.com/LynnReal-AI/LynnReal/blob/main/lynnreal-omni/README_zh-CN.md)
